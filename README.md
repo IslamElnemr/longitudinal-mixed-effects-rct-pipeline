@@ -41,14 +41,6 @@ source("run_all.R")                # Generates synthetic RCT, CSV tables, and 30
 
 ---
 
-## Author & Contact
-
-**Dr. Islam E. Elnemr, MBBCh, M.Sc., FCCS**
-Critical Care Medicine Specialist | Neurology M.Sc. Candidate | Applied Biostatistician
-- **ORCID:** [0000-0002-4415-7304](https://orcid.org/0000-0002-4415-7304)
-- **GitHub:** [github.com/IslamElnemr](https://github.com/IslamElnemr)
-- **LinkedIn:** [linkedin.com/in/islamelnemr](https://www.linkedin.com/in/islamelnemr)
-
 ## License
 
 Licensed under the **MIT License** — see [LICENSE](LICENSE).
