@@ -1,0 +1,25 @@
+{
+  "title": "Longitudinal Linear Mixed-Effects Modelling Pipeline for Perioperative RCTs (R)",
+  "description": "R pipeline for repeated-measures perioperative randomised trials: baseline-adjusted linear mixed-effects models with REML and Satterthwaite df, covariate-adjusted sensitivity analysis, Holm-adjusted emmeans contrasts and residual diagnostics. Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Elnemr, Islam Elsayed",
+      "orcid": "0000-0002-4415-7304"
+    }
+  ],
+  "keywords": [
+    "biostatistics",
+    "R",
+    "reproducible research",
+    "synthetic data",
+    "randomized controlled trial",
+    "linear mixed-effects model",
+    "repeated measures",
+    "emmeans",
+    "Holm correction",
+    "anaesthesia"
+  ]
+}

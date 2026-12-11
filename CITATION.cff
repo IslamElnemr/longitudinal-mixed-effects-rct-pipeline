@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Longitudinal Linear Mixed-Effects Modelling Pipeline for Perioperative RCTs (R)"
+abstract: "R pipeline for repeated-measures perioperative randomised trials: baseline-adjusted linear mixed-effects models with REML and Satterthwaite df, covariate-adjusted sensitivity analysis, Holm-adjusted emmeans contrasts and residual diagnostics."
+authors:
+  - family-names: "Elnemr"
+    given-names: "Islam Elsayed"
+    orcid: "https://orcid.org/0000-0002-4415-7304"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/IslamElnemr/longitudinal-mixed-effects-rct-pipeline"
+keywords:
+  - "biostatistics"
+  - "R"
+  - "reproducible research"
+  - "synthetic data"
+  - "randomized controlled trial"
+  - "linear mixed-effects model"
+  - "repeated measures"
+  - "emmeans"
+  - "Holm correction"
+  - "anaesthesia"
