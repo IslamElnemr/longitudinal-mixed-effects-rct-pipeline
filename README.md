@@ -1,5 +1,7 @@
 # Longitudinal Linear Mixed-Effects Modeling Pipeline for Perioperative RCTs (R)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24869225.svg)](https://doi.org/10.5281/zenodo.24869225)
+
 A reproducible R biostatistical pipeline for analyzing **repeated-measures randomized controlled trials (RCTs)** with unequal, clinically anchored timepoints (e.g., baseline, post-induction, regional block, skin incision, intraoperative intervals, and postoperative recovery up to 24 hours).
 
 > **Data Privacy Notice:**
